@@ -14,7 +14,7 @@ A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/
 
 The future-proof way, easier updates:  
 
-* How to install with git
+* [How to install with git](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-with-git)
 
 The "I like to copy and paste new files all day" way:
 
