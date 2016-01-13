@@ -18,7 +18,7 @@ The "I like to copy and paste new files all day" way:
 
 * How to install without git
 
-###Linux:
+###Linux
 
 * How to install on Linux, general steps
 
