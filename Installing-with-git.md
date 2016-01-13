@@ -19,7 +19,9 @@ Assuming you have already installed the [requirements](https://github.com/Twenty
 
 Git should now start downloading the files and make a folder called "Red-DiscordBot".  
 
-This is pretty much it. Enter the folder, run startRed.bat (or startRedLoop.bat for auto restart in case of error) and follow the instructions.
+This is pretty much it. If you haven't already, [make a new account for the bot](https://discordapp.com/) and join your own server with it.  
+
+Enter the folder, run startRed.bat (or startRedLoop.bat for auto restart in case of error) and follow the instructions.
 
 ## Updates
 
