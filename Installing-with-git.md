@@ -17,7 +17,7 @@ Assuming you have already installed the [requirements](https://github.com/Twenty
 
 `git clone https://github.com/Twentysix26/Red-DiscordBot.git`
 
-Git should now start downloading the files and make a folder called "Red-DiscordBot".  
+Git should now start downloading the files and put everything into a folder called "Red-DiscordBot".  
 
 This is pretty much it. If you haven't already, [make a new account for the bot](https://discordapp.com/) and join your own server with it.  
 
