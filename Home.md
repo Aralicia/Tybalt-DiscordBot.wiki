@@ -1,10 +1,9 @@
-[<img align="right" title="Art by Supergiant Games"  src="https://www.supergiantgames.com/static/images/transistor/cartoon_red.png">](https://www.supergiantgames.com/games/transistor/)
 # Red - Multifunction Discord bot
 ### FUN* / ADMIN / MUSIC
 
 _*now with 100% more trivia!_  <br><br>  
 
-A general wiki for installation, issues and configuration of Red  
+A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/wiki#installation), [issues](https://github.com/Twentysix26/Red-DiscordBot/wiki#common-installation-issues) and [configuration](https://github.com/Twentysix26/Red-DiscordBot/wiki#configuration) of Red  
 <br>
 
 ## Installation
