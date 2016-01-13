@@ -8,7 +8,7 @@ A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/
 
 ## Installation
 
-* Requirements (**do this first!**)
+* [Requirements](https://github.com/Twentysix26/Red-DiscordBot/wiki/Requirements) (**do this first!**)
 
 ### Windows
 
