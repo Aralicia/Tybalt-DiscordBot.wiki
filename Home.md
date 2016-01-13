@@ -8,6 +8,8 @@ A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/
 
 ## Installation
 
+* Requirements (**do this first!**)
+
 ### Windows
 
 The future-proof way, easier updates:  
