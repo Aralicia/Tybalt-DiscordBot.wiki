@@ -3,7 +3,7 @@
 
 _*now with 100% more trivia!_  <br><br>  
 
-A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/wiki#installation), [issues](https://github.com/Twentysix26/Red-DiscordBot/wiki#common-installation-issues) and [configuration](https://github.com/Twentysix26/Red-DiscordBot/wiki#configuration) of Red  
+A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/wiki#installation), [issues](https://github.com/Twentysix26/Red-DiscordBot/wiki#common-issues) and [configuration](https://github.com/Twentysix26/Red-DiscordBot/wiki#configuration) of Red  
 For announcements, help and general chat, [join the official server](https://discord.gg/0k4npTwMvTpv9wrh)!
 <br>
 
