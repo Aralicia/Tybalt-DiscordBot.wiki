@@ -31,4 +31,4 @@ The "I like to copy and paste new files all day" way:
 
 ## Configuration
 
-* json/settings.json
+* json/settings.json (Work in progress!)
