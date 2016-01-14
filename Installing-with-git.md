@@ -27,7 +27,7 @@ Enter the folder, run startRed.bat (or startRedLoop.bat for auto restart in case
 
 ## Updates
 
-Now, everytime you want to update Red and there's a new version available, all you have to do is go into the folder, open git bash and type
+Now, everytime you want to update Red and there's a new version available, all you have to do is go into the folder "Red-DiscordBot", open git bash and type
 
 `git pull`
 
