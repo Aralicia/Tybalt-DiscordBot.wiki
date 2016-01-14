@@ -16,6 +16,8 @@ Fine then. Whatever.
 
 * Follow the instructions. If you messed up the configuration process (way to go!), go into the json folder, delete settings.json and restart Red
 
+Remember that you have to make a new role called "Transistor" (or whatever you specified during the configuration) and then assign yourself to it in order to use the admin commands.  
+
 That's it. For updates you can keep track of the repo or read #annoucements on [the official server](https://discord.gg/0k4npTwMvTpv9wrh). And then you download the new files and replace them. Every single one.
 
 Because that's what you get for not listening to me.
