@@ -27,7 +27,7 @@ The "I like to copy and paste new files all day" way:
 
 ### Common installation issues
 
-* Troubleshooting
+* [Troubleshooting](https://github.com/Twentysix26/Red-DiscordBot/wiki/Troubleshooting)
 
 ## Configuration
 
