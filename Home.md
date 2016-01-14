@@ -23,7 +23,7 @@ The "I like to copy and paste new files all day" way:
 
 ###Linux
 
-* How to install on Linux, general steps
+* [How to install on Linux, general steps](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-on-Linux)
 
 ### Common installation issues
 
