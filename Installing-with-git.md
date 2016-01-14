@@ -1,5 +1,7 @@
 # Installation with git
 
+> Disclaimer: if you modify tracked files (like .py) and then update with git, it might cause a conflict. I won't explain what to do in that case as this guide is mostly for normal users, but there are plenty of good git guides out there
+
 Congratulations, if you're here it means that you made the correct choice and you're going to install Red with git.
 
 This miniguide is Windows oriented but you can do the same on Linux, through the console.
