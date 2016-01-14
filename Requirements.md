@@ -24,4 +24,4 @@ Hopefully things went smoothly.
 If you're on Windows, it's time to install Red herself.
 [Proceed here](https://github.com/Twentysix26/Red-DiscordBot/wiki#windows) and pick your path.  
 
-On Linux, your requirements are not yet fully installed. Proceed with Linux installation general steps guide [**insert link**]
+On Linux, your requirements are not yet fully installed. Proceed with [this guide](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-on-Linux).
