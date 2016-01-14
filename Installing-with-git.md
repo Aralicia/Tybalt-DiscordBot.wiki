@@ -25,6 +25,8 @@ This is pretty much it. If you haven't already, [make a new account for the bot]
 
 Enter the folder, run startRed.bat (or startRedLoop.bat for auto restart in case of error) and follow the instructions.
 
+And we're done. Remember that you have to make a new role called "Transistor", or whatever you specified during the configuration, and then assign yourself to it in order to use admin commands.
+
 ## Updates
 
 Now, everytime you want to update Red and there's a new version available, all you have to do is go into the folder "Red-DiscordBot", open git bash and type
