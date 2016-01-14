@@ -15,6 +15,6 @@ You can follow [this article](http://ask.xmodulo.com/compile-ffmpeg-ubuntu-debia
 
 ##Opus
 
-Work in progress.
+Work in progress. (on some distributions is already installed)
 
 And now, assuming everything went smooth, you're done. You can keep following the [windows guides](https://github.com/Twentysix26/Red-DiscordBot/wiki#windows) to install Red herself, as the procedure is pretty much the same. The worst part is over.
