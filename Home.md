@@ -31,4 +31,4 @@ For installation and general issues:
 
 ## Configuration
 
-* json/settings.json (Work in progress!)
+* [json/settings.json](https://github.com/Twentysix26/Red-DiscordBot/wiki/settings.json)
