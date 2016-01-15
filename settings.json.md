@@ -1,6 +1,5 @@
 # json/settings.json
 
-
 * Red's email  
 `"EMAIL"`  
 * Red's password  
@@ -11,7 +10,7 @@
 `"LOGGING"`  
 * If set to true, only ADMINROLE can add/edit/delete custom commands  
 `"EDIT_CC_ADMIN_ONLY"`  
-* Disables the filter if set to false  
+* Disables the message filters if set to false  
 `"FILTER"`  
 * Time limit (seconds) to answer each round  
 `"TRIVIA_DELAY"`  
