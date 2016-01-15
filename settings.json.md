@@ -22,7 +22,7 @@
 `"TRIVIA_MAX_SCORE"`   
 * Bot plays trivia as well (gains a point if no one gets the answer)  
 `"TRIVIA_BOT_PLAYS"`  
-* Disables custom commands   
+* Enables/disables custom commands   
 `"CUSTOMCOMMANDS"`  
 * Download mode. No need to modify it, use !downloadmode  
 `"DOWNLOADMODE"`  
