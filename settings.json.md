@@ -14,7 +14,7 @@
 `"FILTER"`  
 * Time limit (seconds) to answer each round  
 `"TRIVIA_DELAY"`  
-* Trivia startable and stoppable only by ADMINROLE  
+* If set to true, only ADMINROLE can start and stop trivia sessions  
 `"TRIVIA_ADMIN_ONLY"`  
 * Seconds elapsed before trivia stops (no activity in chat)  
 `"TRIVIA_TIMEOUT"`  
