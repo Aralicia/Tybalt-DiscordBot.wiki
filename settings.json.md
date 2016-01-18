@@ -28,6 +28,8 @@
 `"DOWNLOADMODE"`  
 * Volume. Use !volume instead  
 `"VOLUME"`  
+* Seconds before poll ends  
+`"POLL_DURATION"`  
 * You can set your ID to this if you want to use !debug and !exec. Ignore it if you don't know what this means.  
   Never set the ID to someone other than yourself, as it would be a potential security risk.  
 `"DEBUG_ID"`   
