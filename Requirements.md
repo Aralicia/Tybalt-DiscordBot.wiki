@@ -6,7 +6,9 @@
 - [Install Git](https://git-scm.com/download/win), don't forget to check ["Use Git from the Windows Command Prompt"](http://i.imgur.com/guis7EE.png)  
 
 - If you're on Windows, open the start menu, type cmd, right click and open the command prompt as admin.  
-If you're on Linux, I don't think there's any need to tell you that you have to do this in the console. Now:  
+If you're on Linux, I don't think there's any need to tell you that you have to do this in the console. 
+
+Now:  
 ```
 pip install git+https://github.com/Rapptz/discord.py@async
 pip install requests
