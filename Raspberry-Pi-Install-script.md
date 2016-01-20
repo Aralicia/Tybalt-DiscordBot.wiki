@@ -26,6 +26,7 @@ cd x264
 ./configure --host=arm-unknown-linux-gnueabi --enable-static --disable-opencl
 sudo make
 sudo install
+cd
 cd /usr/src
 git clone git://source.ffmpeg.org/ffmpeg.git
 cd ffmpeg
