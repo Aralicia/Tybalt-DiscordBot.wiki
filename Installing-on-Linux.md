@@ -2,7 +2,7 @@
 
 A general guide, tested on Ubuntu 15.10 and Raspberry Pi (original), made by NepNep.  
 
-If you're on Ubuntu, [you might want to try this instead](https://github.com/Twentysix26/Red-DiscordBot/wiki/Ubuntu-Install-script) for an easy installation.
+Or you might want to try these easy install scripts, [for Ubuntu](https://github.com/Twentysix26/Red-DiscordBot/wiki/Ubuntu-Install-script) and [for Raspeberry Pi](https://github.com/Twentysix26/Red-DiscordBot/wiki/Raspberry-Pi-Install-script).  
 
 ###Updating first
 
