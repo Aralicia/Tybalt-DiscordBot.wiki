@@ -32,3 +32,20 @@ For installation and general issues:
 ## Configuration
 
 * [json/settings.json](https://github.com/Twentysix26/Red-DiscordBot/wiki/settings.json)
+
+## NepNep To Do list
+
+[X] Fix FFMPEG music for Linux
+[X] Make Compiling faster
+     [X] Shorten Script
+     [X] Enable Multi-Threaded Use
+[-] Made a Redhat Distro Install script
+     [X] Get Python/pip to work
+     [ ] Get FFMPEG to work
+     [ ] Get the actual bot running
+[ ] Make a Shell Launcher and Loop Launcher for Linux
+[ ] Make a GUI for Windows
+[ ] Fix Raspberry Pi Install scripts
+[?] Overthrow Twentysix
+
+[X]-Done  [-]-Partial Completion  [?]-Status Unknown 
