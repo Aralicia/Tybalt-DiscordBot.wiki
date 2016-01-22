@@ -1,5 +1,5 @@
 #Raspberry Pi Autoinstaller
-Save this as a .sh file and run it. Made by NepNep.  
+###NOT FULLY TESTED. DONT USE!
 
 ```
 #!/bin/sh
