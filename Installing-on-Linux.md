@@ -62,3 +62,9 @@ or
 cd Desktop/Red-DiscordBot/
 sudo python3 red.py
 ```
+
+###Updating Red
+```
+cd Desktop/Red-DiscordBot/
+sudo git pull
+```
