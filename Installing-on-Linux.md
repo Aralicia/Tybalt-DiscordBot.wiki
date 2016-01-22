@@ -2,7 +2,7 @@
 
 A general guide, tested on Ubuntu 15.10 and Raspberry Pi (WIP), made by NepNep.  
 
-Or you might want to try these easy install scripts, [for Ubuntu and Debian Distros](https://github.com/Twentysix26/Red-DiscordBot/wiki/Ubuntu-Install-script) and [for Raspeberry Pi (Don't Use, WIP) ](https://github.com/Twentysix26/Red-DiscordBot/wiki/Raspberry-Pi-Install-script).  
+Or you might want to try these easy install scripts, [for Ubuntu and Debian Distros](https://github.com/Twentysix26/Red-DiscordBot/wiki/Ubuntu-Debian-Install-script) and [for Raspeberry Pi (Don't Use, WIP) ](https://github.com/Twentysix26/Red-DiscordBot/wiki/Raspberry-Pi-Install-script).  
 
 ###Add the FFMPEG repository first, then install that
 
