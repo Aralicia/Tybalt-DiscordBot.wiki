@@ -54,6 +54,8 @@ For installation and general issues:
 [ ] Fix Raspberry Pi Install scripts
 
 [?] Overthrow Twentysix
+
+[?] Prove that JennJenn is actually 12
 ```
 
 [X]-Done  [-]-Partial Completion  [?]-Status Unknown 
