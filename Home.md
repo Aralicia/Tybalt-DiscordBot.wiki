@@ -51,7 +51,7 @@ For installation and general issues:
 
 [ ] Make a GUI for Windows
 
-[ ] Fix Raspberry Pi Install scripts
+[-] Fix Raspberry Pi Install scripts
 
 [?] Overthrow Twentysix
 
