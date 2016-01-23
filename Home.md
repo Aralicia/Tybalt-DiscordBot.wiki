@@ -9,7 +9,7 @@ For announcements, help and general chat, [join the official server](https://dis
 
 ## Installation
 
-* [Requirements](https://github.com/Twentysix26/Red-DiscordBot/wiki/Requirements) (**do this first!**)
+* [Windows Requirements](https://github.com/Twentysix26/Red-DiscordBot/wiki/Requirements) (**do this first!**)
 
 ### Windows
 
