@@ -1,7 +1,7 @@
 #Ubuntu/Debian Autoinstaller
 
 Save this as a .sh file and run it. Made by NepNep.
-(adjust "-j2" to however many cores your machine has. ie. -j4)
+(adjust "-j2" to however many cores your machine has, or delete it entirely for single core machines(raspberrypi A/Zero).)
 ```
 #!/bin/sh
 cd
