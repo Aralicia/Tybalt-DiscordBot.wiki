@@ -7,11 +7,11 @@ A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/
 For announcements, help and general chat, [join the official server](https://discord.gg/0k4npTwMvTpv9wrh)!
 <br>
 
-## Installation
-
-* [Windows Requirements](https://github.com/Twentysix26/Red-DiscordBot/wiki/Requirements) (**do this first!**)
+### Installation
 
 ### Windows
+
+* [Windows Requirements](https://github.com/Twentysix26/Red-DiscordBot/wiki/Requirements) (**do this first!**)
 
 The future-proof way, easier updates:  
 
