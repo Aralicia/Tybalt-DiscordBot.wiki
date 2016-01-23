@@ -36,7 +36,7 @@ For installation and general issues:
 ## NepNep To Do list
 ```
 [X] Fix FFMPEG music for Linux
-     [ ] Fix OpenSSL
+     [X] Fix OpenSSL
 
 [X] Make Compiling faster
      [X] Shorten Script
@@ -51,7 +51,7 @@ For installation and general issues:
 
 [ ] Make a GUI for Windows
 
-[-] Fix Raspberry Pi Install scripts
+[X] Fix Raspberry Pi Install scripts
 
 [?] Overthrow Twentysix
 
