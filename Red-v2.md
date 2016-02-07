@@ -15,6 +15,8 @@ Since Red is now modular, only discord.py is really *needed*, any other requirem
 ```
 pip3 install git+https://github.com/Rapptz/discord.py@async
 ```
+discord.py *must be* up to date.
+
 **Audio related requirements:**
 ```
 pip3 install youtube_dl
