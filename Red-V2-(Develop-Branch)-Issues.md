@@ -17,7 +17,7 @@ You need to download (or copy from the Master Branch) these into the Develop Fol
 • Trivia [Traceback Error](http://puu.sh/mZI33/350d37547e.png)<br>
 <br><br>
 
-**Add**
+**Add**<br>
 • Pause - in Audio Commands<br>
 • Resume - in Audio Commands<br>
 • Previous features from Master Branch : Twitch Alerts, Economy, etc.<br>
