@@ -21,7 +21,11 @@ The future-proof way, easier updates:
 
 The "I like to copy and paste new files all day" way:
 
-* [How to install without git](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-without-git)
+* [How to install without git](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-without-git) 
+
+Red Version 2 (Develop Branch):
+
+* [How to install Red V2](https://github.com/Twentysix26/Red-DiscordBot/wiki/Red-v2)
 
 ###Linux
 
@@ -30,6 +34,9 @@ The "I like to copy and paste new files all day" way:
 ## Common issues  
 For installation and general issues:
 * [Troubleshooting](https://github.com/Twentysix26/Red-DiscordBot/wiki/Troubleshooting)
+
+For issues regarding Develop Branch:
+* [Red V2 Issues](https://github.com/Twentysix26/Red-DiscordBot/wiki/Red-V2-(Develop-Branch)-Issues)
 
 ## Configuration
 
