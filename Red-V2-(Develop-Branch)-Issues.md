@@ -24,5 +24,6 @@ You need to download (or copy from the Master Branch) these into the Develop Fol
 **Add**<br>
 • Pause - in Audio Commands<br>
 • Resume - in Audio Commands<br>
+• Queue - list of songs in queue<br>
 • Previous features from Master Branch : Twitch Alerts, Economy, etc.<br>
 <br>
