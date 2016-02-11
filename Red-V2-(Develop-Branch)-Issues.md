@@ -12,11 +12,11 @@ You need to download (or copy from the Master Branch) these into the Develop Fol
 
 ###Current Issues / Things to Add
 **Fix**<br>
-• Loop - Does not loop at all<br>
+~~• Loop - Does not loop at all~~<br>
 ~~• 8 / 8ball - Currently works if question is in quotations. Not intended to be that way.~~<br>
 • Trivia [Traceback Error](http://puu.sh/mZI33/350d37547e.png)<br>
 • Custom Commands - Allow line breaks<br>
-• song - Add link with the song title<br>
+~~• song - Add link with the song title~~<br>
 • shuffle / skip - Remove from queue lock<br>
 ~~• Local - commands aren't working~~
 <br><br>
