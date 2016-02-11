@@ -7,8 +7,6 @@ A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/
 For announcements, help and general chat, [join the official server](https://discord.gg/0k4npTwMvTpv9wrh)!
 <br>
 
-###Poll for Linux users: http://strawpoll.me/6617180
-
 ### Installation
 
 ### Windows
