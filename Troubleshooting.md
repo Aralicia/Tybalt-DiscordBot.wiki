@@ -42,11 +42,11 @@ Red needs a separate account. Create a new one, don't use yours.
 Make a "Transistor" role (or whatever you specified during configuration) and assign yourself to it.
 
 ##Other issues
-![](https://cdn.discordapp.com/attachments/133049553984159745/148323988802764801/unknown.png)
+`BlockingIOError: [WinError10035] A non-blocking socket operation could not be completed immediately`
 
-It's most likely the connection on your end. Get a stable connection (not wifi) and restart the bot. It fixes this problem 99% of the time.<br>
+It's most likely the connection on your end. Get a stable connection (not wifi) and restart the bot. It fixes this problem 99% of the time.
 
-Remember to check Red V2 Issues as well!
+_Remember to check Red V2 Issues as well!_
 
 ***
 
