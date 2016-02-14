@@ -20,7 +20,8 @@ You need to download (or copy from the Master Branch) these into the Develop Fol
 ~~• song - Add link with the song title~~<br>
 • shuffle / skip - Remove from queue lock<br>
 ~~• Local - commands aren't working~~<br>
-• Playlist - Change auto-loop
+• Playlist - Change auto-loop<br>
+• Endpoll - Someone reported that it's not there.
 <br><br>
 
 **Add**<br>
