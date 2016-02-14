@@ -8,7 +8,8 @@ _`pip3 install --upgrade git+https://github.com/Rapptz/discord.py@async`_ <br><b
 ###Audio Related Issues
 ![](https://cdn.discordapp.com/attachments/133049553984159745/146034256890691584/unknown.png)<br>
 You need to download (or copy from the Master Branch) these into the Develop Folder (image below)<br>
-![](https://cdn.discordapp.com/attachments/133049553984159745/146068865208680458/unknown.png)<br><br><Br>
+![](https://cdn.discordapp.com/attachments/133049553984159745/146068865208680458/unknown.png)<br>
+<br><Br>
 
 ###Current Issues / Things to Add
 **Fix**<br>
@@ -18,7 +19,8 @@ You need to download (or copy from the Master Branch) these into the Develop Fol
 • Custom Commands - Allow line breaks<br>
 ~~• song - Add link with the song title~~<br>
 • shuffle / skip - Remove from queue lock<br>
-~~• Local - commands aren't working~~
+~~• Local - commands aren't working~~<br>
+• Playlist - Change auto-loop
 <br><br>
 
 **Add**<br>
