@@ -23,7 +23,7 @@ For announcements, help and general chat, [join the official server](https://dis
 
 ## How to use
 
-* [Some general tips](#)
+* [Some general tips](https://github.com/Twentysix26/Red-DiscordBot/wiki/General-tips)
 
 ## Common issues  
 For installation and general issues:
