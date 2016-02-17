@@ -13,7 +13,7 @@ Assuming you have already installed the [requirements](https://github.com/Twenty
 
 ![Git bash](http://i.imgur.com/IUz179P.png)
 
-* Type
+* Type (well, copy/paste):
 ```
 git clone -b develop --single-branch https://github.com/Twentysix26/Red-DiscordBot.git Red-DiscordBot
 ```
