@@ -21,12 +21,12 @@ You need to download (or copy from the Master Branch) these into the Develop Fol
 • shuffle / skip - Remove from queue lock<br>
 ~~• Local - commands aren't working~~<br>
 • Playlist - Change auto-loop<br>
-• Endpoll - Someone reported that it's not there.
+~~• Endpoll - Someone reported that it's not there.~~ Lies.
 <br><br>
 
 **Add**<br>
 • Pause - in Audio Commands<br>
 • Resume - in Audio Commands<br>
-• Queue - list of songs in queue<br>
+~~• Queue - list of songs in queue~~<br>
 • Previous features from Master Branch : Twitch Alerts, ~~Economy~~, etc.<br>
 <br>
