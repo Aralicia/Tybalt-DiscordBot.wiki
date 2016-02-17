@@ -37,10 +37,6 @@ If you already did you might have two different versions of python and the older
 
 Red needs a separate account. Create a new one, don't use yours.
 
-> Whenever I do an admin command it says "I don't take order from you."
-
-Make a "Transistor" role (or whatever you specified during configuration) and assign yourself to it [Discord Server Roles].
-
 ##Other issues
 `BlockingIOError: [WinError10035] A non-blocking socket operation could not be completed immediately`
 
