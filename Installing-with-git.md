@@ -17,7 +17,7 @@ Assuming you have already installed the [requirements](https://github.com/Twenty
 
 * Type
 
-`git clone https://github.com/Twentysix26/Red-DiscordBot.git`
+`git clone -b develop --single-branch https://github.com/Twentysix26/Red-DiscordBot.git Red-DiscordBot`
 
 Git should now start downloading the files and put everything into a folder called "Red-DiscordBot".  
 
