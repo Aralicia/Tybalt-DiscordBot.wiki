@@ -49,8 +49,6 @@ Red needs a separate account. Create a new one, don't use yours.
 
 It's most likely the connection on your end. Get a stable connection (not wifi) and restart the bot. It fixes this problem 99% of the time.
 
-_Remember to check Red V2 Issues as well!_
-
 ***
 
 **If you reached the end of this list and your problem is not here, [head into #support](https://discord.gg/0k4npTwMvTpv9wrh) to get some help.**
