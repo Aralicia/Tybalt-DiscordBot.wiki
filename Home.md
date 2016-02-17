@@ -1,11 +1,9 @@
-# Red - Multifunction Discord bot*
-### FUN / ADMIN / MUSIC
+# Red - A fully customizable Discord bot
+### FUN / ADMIN / MUSIC*
 
-_*now fully modular!_  <br><br>  
+_*now with queues!_  <br><br>  
 
-**_[CURRENTLY EDITING THE WIKI TO SWITCH TO V2, INFO MAY BE INEXACT / MISSING. CHECK BACK IN A FEW HOURS]_**
-
-A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/wiki#installation), [issues](https://github.com/Twentysix26/Red-DiscordBot/wiki#common-issues) and [configuration](https://github.com/Twentysix26/Red-DiscordBot/wiki#configuration) of Red  
+A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/wiki#installation), [issues](https://github.com/Twentysix26/Red-DiscordBot/wiki#common-issues) and [guides](https://github.com/Twentysix26/Red-DiscordBot/wiki#how-to-use) about Red  
 For announcements, help and general chat, [join the official server](https://discord.gg/0k4npTwMvTpv9wrh)!
 <br>
 
@@ -28,6 +26,3 @@ For announcements, help and general chat, [join the official server](https://dis
 ## Common issues  
 For installation and general issues:
 * [Troubleshooting](https://github.com/Twentysix26/Red-DiscordBot/wiki/Troubleshooting)
-
-For issues regarding Develop Branch:
-* [Red V2 Issues](https://github.com/Twentysix26/Red-DiscordBot/wiki/Red-V2-(Develop-Branch)-Issues)
