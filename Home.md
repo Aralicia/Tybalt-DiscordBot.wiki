@@ -1,7 +1,7 @@
-# Red - Multifunction Discord bot
-### FUN* / ADMIN / MUSIC
+# Red - Multifunction Discord bot*
+### FUN / ADMIN / MUSIC
 
-_*now with 100% more trivia!_  <br><br>  
+_*now fully modular!_  <br><br>  
 
 **_[CURRENTLY EDITING THE WIKI TO SWITCH TO V2, INFO MAY BE INEXACT / MISSING. CHECK BACK IN A FEW HOURS]_**
 
