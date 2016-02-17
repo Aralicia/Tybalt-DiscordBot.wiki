@@ -9,7 +9,7 @@ A general wiki for [installation](https://github.com/Twentysix26/Red-DiscordBot/
 For announcements, help and general chat, [join the official server](https://discord.gg/0k4npTwMvTpv9wrh)!
 <br>
 
-### Installation
+## Installation
 
 ### Windows
 
@@ -20,6 +20,10 @@ For announcements, help and general chat, [join the official server](https://dis
 ###Linux
 
 * [How to install on Linux, general steps](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-on-Linux)
+
+## How to use
+
+* [Some general tips](#)
 
 ## Common issues  
 For installation and general issues:
