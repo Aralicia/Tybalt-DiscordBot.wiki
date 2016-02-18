@@ -2,7 +2,7 @@
 
 A general guide, tested on Ubuntu 15.10 and Raspberry Pi (WIP), made by NepNep.  
 
-~~Or you might want to try these easy install scripts, [for Ubuntu and Debian Distros](https://github.com/Twentysix26/Red-DiscordBot/wiki/Ubuntu-Debian-Install-script).~~ [Need to update them]  
+Or you might want to try these easy install scripts, [for Ubuntu and Debian Distros](https://github.com/Twentysix26/Red-DiscordBot/wiki/Ubuntu-Debian-Install-script).  
 
 ###Lets just get this general headache out of the way
 ```
