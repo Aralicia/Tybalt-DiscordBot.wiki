@@ -18,15 +18,15 @@ sudo ./configure
 sudo make -j2
 sudo make install
 cd
+sudo pip3.5 install --upgrade pip
 sudo pip3.5 install git+https://github.com/Rapptz/discord.py@async
-sudo pip3.5 install requests
 sudo pip3.5 install youtube_dl
 sudo pip3.5 install beautifulsoup4
+sudo pip3.5 install imgurpython
 cd
-cd Desktop/
-sudo git clone https://github.com/Twentysix26/Red-DiscordBot.git
+git clone -b develop --single-branch https://github.com/Twentysix26/Red-DiscordBot.git Red-DiscordBot
 cd Red-DiscordBot
-sudo python3 red.py
+sudo python3.5 red.py
 ```
 
 Dont know how to run it? No Problem
