@@ -15,7 +15,7 @@ Cogs are contained in the cogs folder. Adding a new one (that isn't included in 
 
 ####Permissions:
 * Red will always respond to the owner, regardless of blacklists, whitelists, ignored channels/servers
-* The owner is set during the initial configuration or with `!setowner`
+* The owner is set during the initial configuration or with `!set owner`
 * Compared to the first version Red, admin roles and mod roles are not *strictly* necessary. Most commands check for permissions too. For example, if a user with permissions to manage messages tries to use the cleanup command, it will still work.  
 
 ####Help function:
