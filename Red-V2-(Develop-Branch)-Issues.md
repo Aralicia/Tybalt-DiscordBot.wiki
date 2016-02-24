@@ -16,7 +16,7 @@ You need to download (or copy from the Master Branch) these into the Develop Fol
 ~~• Loop - Does not loop at all~~<br>
 ~~• 8 / 8ball - Currently works if question is in quotations. Not intended to be that way.~~<br>
 ~~• Trivia [Traceback Error](http://puu.sh/mZI33/350d37547e.png)<br>~~
-• Custom Commands - Allow line breaks<br>
+~~• Custom Commands - Allow line breaks~~<br>
 ~~• song - Add link with the song title~~<br>
 • shuffle / skip - Remove from queue lock<br>
 ~~• Local - commands aren't working~~<br>
@@ -25,8 +25,8 @@ You need to download (or copy from the Master Branch) these into the Develop Fol
 <br><br>
 
 **Add**<br>
-• Pause - in Audio Commands<br>
-• Resume - in Audio Commands<br>
+~~• Pause - in Audio Commands~~<br>
+~~• Resume - in Audio Commands~~<br>
 ~~• Queue - list of songs in queue~~<br>
 • Previous features from Master Branch : ~~Twitch Alerts~~, ~~Economy~~, etc.<br>
 <br>
