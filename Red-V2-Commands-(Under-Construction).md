@@ -6,6 +6,13 @@ If you are confused, type in `[p]help <command>` and if help command lists subco
 
 `[p]` being short for your prefix, such as `!`, `.`, `^`
 
+<br><br><br>
+**NOTE:** Do not write your commands in `[]` or `<>`. 
+
+_Wrong Example_: [p]play <http://youtube.com.....>
+
+_Right Example_:  [p]play http://youtube.com.....
+
 ###Audio Help
 |  Commands |  Description |
 |---|---|
@@ -35,3 +42,28 @@ If you are confused, type in `[p]help <command>` and if help command lists subco
 | [p]stop | Stops audio activities  |
 | [p]sing | Make Red sing!  |
 | [p]play | Plays link  |
+
+
+###Custom Commands
+|  Commands |  Description |
+|---|---|
+| [p]delcom  | Deletes a custom command  | 
+| [p]addcom  | Adds a custom command  | 
+| [p]customcommands  |   | 
+| [p]editcom  | Edits a custom command  | 
+
+###Economy
+|  Commands |  Description |
+|---|---|
+| [p]payday  | Get some free credits | 
+| [p]slot  | Play the slot machine | 
+| [p]economyset  | Changes economy module settings  | 
+| [p]economyset paydaycredits <credits> | Credits earned each payday | 
+| [p]economyset slotmax <bid> | Maximum slot machine bid | 
+| [p]economyset paydaytime <seconds>  | Seconds between each payday | 
+| [p]economyset slotmin <bid> | Minimum slot machine bid | 
+| [p]bank  | Bank operations | 
+| [p]bank balance [user]  | Shows balance of user. | 
+| [p]bank transfer <user> <sum>  | Transfer credits to other users | 
+| [p]bank register  | Registers an account at the Twentysix bank | 
+| [p]payouts  | Shows slot machine payouts | 
