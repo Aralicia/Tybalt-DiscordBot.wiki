@@ -13,8 +13,8 @@ If you are confused, type in `[p]help <command>` and if help command lists subco
 | [p]resume  |  Resumes currently paused song (no subcommands) | 
 | [p]skip | Skips song  | 
 | [p]list | Lists playlist (has subcommands)  |  
-| p]list playlist   |   | 
-| p]list local   |   | 
+| [p]list playlist   |   | 
+| [p]list local   |   | 
 | [p]list queue   |   | 
 | [p]local <local folder name> | Plays local playlist  | 
 | [p]mix | Plays saved playlist (shuffled)  | 
@@ -30,7 +30,7 @@ If you are confused, type in `[p]help <command>` and if help command lists subco
 | [p]prev | Previous song  |
 | [p]addplaylist <playlist name> <playlist link> | Adds tracks from youtube playlist link. |
 |  | Do not use spaces in playlist name |
-|  | replace them with hyphens or underscores instead |
+|  | Replace them with hyphens or underscores instead |
 | [p]song or [p]title | Shows the current song title  |
 | [p]stop | Stops audio activities  |
 | [p]sing | Make Red sing!  |
