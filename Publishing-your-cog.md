@@ -34,5 +34,5 @@ If your cog package doesn't meet the requirements it will be rejected.
 ## Updating your published cog  
 
 **In case** your folder structure changed (for example, you added another file to the data folder) generate another info.json  
-Then, if you published it with a pull request, just make another. 
+Then, if you published it with a pull request, just make another.  
 Otherwise send another zip to the staff/dev.
