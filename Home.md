@@ -23,6 +23,7 @@ For announcements, help and general chat, [join the official server](https://dis
 
 * [Some general tips](https://github.com/Twentysix26/Red-DiscordBot/wiki/General-tips)
 
+* [Command list](https://github.com/Twentysix26/Red-DiscordBot/wiki/Red-V2-Commands) (Work in progress!)
 ## Common issues  
 For installation and general issues:
 * [Troubleshooting](https://github.com/Twentysix26/Red-DiscordBot/wiki/Troubleshooting)
