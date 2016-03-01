@@ -129,6 +129,8 @@ Right Example:  [p]play http://youtube.com.....
 ###Streams
 |  Commands |  Description |
 |---|---|
+| [p]hitbox [name] | Checks if hitbox stream is online | 
+| [p]twitch [name] | Checks if twitch stream is online | 
 | [p]streamalert  | Adds/removes stream alerts from the current channel | 
 | [p]streamalert twitch [channel] | Checks if twitch stream is online | 
 | [p]streamalert hitbox [channel]  | Checks if hitbox stream is online | 
