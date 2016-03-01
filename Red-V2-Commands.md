@@ -82,7 +82,8 @@ Right Example:  [p]play http://youtube.com.....
 |---|---|
 | [p]flip or [p]flip [user]  | Flips a coin... or a user. | 
 | [p]rps [rock, paper, or scissors]  | Play rock paper scissors | 
-| [p]poll [question];[option1];[option2]  etc | Starts a poll (Need to add end poll) | 
+| [p]poll [question];[option1];[option2]  etc | Starts a poll | 
+| [p]poll stop | Ends a poll | 
 | [p]roll [number] | Rolls random number (between 1 and user choice). Default number is 100 | 
 | [p]8  [question?] | Ask 8 ball a question | 
 |   | Must end with a "?" | 
