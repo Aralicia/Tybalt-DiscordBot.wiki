@@ -139,9 +139,14 @@ Right Example:  [p]play http://youtube.com.....
 ###Trivia
 |  Commands |  Description |
 |---|---|
-| [p] |  | 
+| [p]trivia | Show's trivia list names (has subcommands) | 
+| [p]trivia [list name] | Start a trivia session with the specified list | 
+| [p]trivia stop | Ends the current session | 
 
 ###No Category
 |  Commands |  Description |
 |---|---|
-| [p] |  | 
+| [p]uptime | Shows how long Red's been online | 
+| [p]set | Changes settings (has subcommand) | 
+| [p]set owner | Sets owner. | 
+| [p]help | Shows list of commands | 
