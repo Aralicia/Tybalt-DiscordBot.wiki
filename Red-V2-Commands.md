@@ -103,7 +103,27 @@ Right Example:  [p]play http://youtube.com.....
 ###Mod
 |  Commands |  Description |
 |---|---|
-| [p] |  | 
+| [p]ignore | Adds servers/channels to ignorelist (has subcommands) | 
+| [p]ignore server | Ignores current server | 
+| [p]ignore channel or [p]ignore channel [channel] | Ignores channel, defaults to current one | 
+| [p]ban [user] [days=0] | Bans user and deletes last X days worth of messages. | 
+| [p]modset | Manages server administration settings. (has subcommands) | 
+| [p]modset adminrole [role_name] | Sets the admin role for this server, case insensitive. | 
+| [p]modset modrole [role_name] | Sets the mod role for this server, case insensitive. | 
+| [p]cleanup | Deletes messages. | 
+| [p]cleanup messages [number] | Deletes last X messages. | 
+| [p]cleanup user [name/mention] [number] | Deletes last X messages from specified user. | 
+| [p]cleanup text "Text here" [number] | Deletes last X messages matching the specified text. | 
+| [p]filter | Adds/removes words from filter | 
+| [p]filter remove [words...] | Remove words from the filter | 
+| [p]filter add [words...] | Adds words to the filter | 
+| [p]unignore | Removes servers/channels from ignorelist (has subcommands) | 
+| [p]unignore server | Removes current server from ignore list | 
+| [p]unignore channel or [p]unignore channel [channel] | Removes channel from ignore list | 
+| [p]editrole | Edits roles settings (has subcommands) | 
+| [p]editrole [colour|color] [role] [value] | Edits a role's colour | 
+| [p]editrole name [role] [name] | Edits a role's name | 
+| [p]kick [user] | Kicks user. | 
 
 
 ###Streams
