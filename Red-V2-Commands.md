@@ -12,6 +12,16 @@ Wrong Example: [p]play [http://youtube.com.....]
 
 Right Example:  [p]play http://youtube.com.....
 
+
+###Alias Help
+|  Commands |  Description |
+|---|---|
+| [p]alias  |  Manage per-server aliases for commands (has subcommands) | 
+| [p]alias show [command]  |  Shows what command the alias executes. | 
+| [p]alias add [command] [to_execute]  |  Add an alias for a command | 
+| [p]alias help [command]  |  Tries to execute help for the base command of the alias | 
+| [p]alias del [command]  |  Deletes an alias | 
+
 ###Audio Help
 |  Commands |  Description |
 |---|---|
@@ -90,6 +100,11 @@ Right Example:  [p]play http://youtube.com.....
 | [p]imgur [search] | Retrieves a random imgur picture | 
 | [p]gifr [search]  | Retrieves a random gif from a giphy search | 
 
+###Mod
+|  Commands |  Description |
+|---|---|
+| [p] |  | 
+
 
 ###Streams
 |  Commands |  Description |
@@ -97,3 +112,13 @@ Right Example:  [p]play http://youtube.com.....
 | [p]streamalert  | Adds/removes stream alerts from the current channel | 
 | [p]streamalert twitch [channel] | Checks if twitch stream is online | 
 | [p]streamalert hitbox [channel]  | Checks if hitbox stream is online | 
+
+###Trivia
+|  Commands |  Description |
+|---|---|
+| [p] |  | 
+
+###No Category
+|  Commands |  Description |
+|---|---|
+| [p] |  | 
