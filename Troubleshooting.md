@@ -50,6 +50,10 @@ Red needs a separate account. Create a new one, don't use yours.
 
 It's most likely the connection on your end. Get a stable connection (not wifi) and restart the bot. It fixes this problem 99% of the time.
 
+>Why is Red spamming streamalerts?
+
+It could be the streamer at fault or the Twitch API freaking out.
+
 ***
 
 **If you reached the end of this list and your problem is not here, [head into #support](https://discord.gg/0k4npTwMvTpv9wrh) to get some help.**
