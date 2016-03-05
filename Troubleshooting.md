@@ -54,6 +54,14 @@ It's most likely the connection on your end. Get a stable connection (not wifi) 
 
 It could be the streamer at fault or the Twitch API freaking out.
 
+>How do I submit my own cog?
+
+Send your .py file to either Twentysix or JennJenn on discord server. Once approved, it will be posted in the #user_made_cogs channel.
+
+>Can I submit my own trivia list?
+
+Of course! Feel free to send it to us or the Trivia "issue" on our github.
+
 ***
 
 **If you reached the end of this list and your problem is not here, [head into #support](https://discord.gg/0k4npTwMvTpv9wrh) to get some help.**
