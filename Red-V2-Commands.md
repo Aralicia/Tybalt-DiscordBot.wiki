@@ -122,7 +122,7 @@ Right Example:  [p]play http://youtube.com.....
 | [p]unignore server | Removes current server from ignore list | 
 | [p]unignore channel or [p]unignore channel [channel] | Removes channel from ignore list | 
 | [p]editrole | Edits roles settings (has subcommands) | 
-| [p]editrole [colour|color] [role] [value] | Edits a role's colour | 
+| [p]editrole colour [role] [value] | Edits a role's colour | 
 | [p]editrole name [role] [name] | Edits a role's name | 
 | [p]kick [user] | Kicks user. | 
 
