@@ -25,6 +25,8 @@ For announcements, help and general chat, [join the official server](https://dis
 
 * [Command list](https://github.com/Twentysix26/Red-DiscordBot/wiki/Red-V2-Commands) (Work in progress!)
 
+* [Audio module](https://github.com/Twentysix26/Red-DiscordBot/wiki/Audio-module)
+
 ## Common issues  
 For installation and general issues:
 * [Troubleshooting](https://github.com/Twentysix26/Red-DiscordBot/wiki/Troubleshooting)
