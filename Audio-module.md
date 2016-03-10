@@ -6,7 +6,10 @@ Red will automatically join the voice channel of whoever it's issuing the comman
 
 ##Queue mode
 
-Queue mode forces the use of queue whenever possible/necessary. It also restricts a variety of commands if other people are already present.  Admins and mods are immune to it. Skipping is possible only through skip vote
+Queue mode forces the use of queue whenever possible/necessary. It also restricts a variety of commands if other people are already present.  Admins and mods are immune to it. Skipping is possible only through skip vote.  
+Queue mode can be disabled with  
+`!audioset queuemode`  
+Requires mod permissions or superior.
 
 ## Local playlists
 
