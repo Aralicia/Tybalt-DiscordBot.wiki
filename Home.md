@@ -1,5 +1,5 @@
 # Tybalt - Discord bot for /r/GuildWars2
-### Based on Red by Twentysix26
+### _Based on Red by Twentysix26_
 
 Welcome to the Tybalt-DiscordBot wiki.
 
