@@ -15,7 +15,18 @@ _This is were the list of Tybalt's commands will be when it is done_
 * na (or NA)  
 * raid  
 * randcom  
+* wiki  
+
+###Role handlers###
 
 Command|Description  
-eu|(Toggle) Sets/Unsets user's roll to EU.  
-na|(Toggle) Sets/Unsets user's roll to NA.  
+---|---
+eu|(Toggle) Sets/Unsets user's role to EU.  
+na|(Toggle) Sets/Unsets user's role to NA.  
+
+###GW2 API###
+Command|Description  
+---|---
+trait _\<trait\>_|Describes a trait.
+skill _\<skill\>_|Describes a skill.
+item _\<item\>_|Describes an item.
