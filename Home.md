@@ -11,7 +11,7 @@ _This is were the list of Tybalt's commands will be when it is done_
 
 ##List of commands##
 
-    +eu (or EU)  
+* eu (or EU)  
 +    na (or NA)  
-+raid  
--randcom  
++ raid  
+-  randcom  
