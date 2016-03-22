@@ -16,6 +16,6 @@ _This is were the list of Tybalt's commands will be when it is done_
 * raid  
 * randcom  
 
-Command|Description
-eu|(Toggle) Sets/Unsets user's roll to EU.
-na|(Toggle) Sets/Unsets user's roll to NA.
+Command|Description  
+eu|(Toggle) Sets/Unsets user's roll to EU.  
+na|(Toggle) Sets/Unsets user's roll to NA.  
