@@ -24,7 +24,7 @@ Command|Description
 ---|---
 !trait _\<trait\>_|Display a trait.
 !skill _\<skill\>_|Display a skill.
-~~!item _\<item\>_~~|~~Describes an item.~~_This command isn't yet available_
+~~!item _\<item\>_~~|~~Describes an item.~~_This command isn't available yet_
 
 ###Raid###
 Command|Description  
